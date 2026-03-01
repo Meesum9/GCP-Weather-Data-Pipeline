@@ -1,0 +1,39 @@
+[2026-02-27T17:05:56.929+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: 01_gcp_connection_test.create_airflow_test_dataset manual__2026-02-27T17:00:50.251864+00:00 [queued]>
+[2026-02-27T17:05:56.943+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: 01_gcp_connection_test.create_airflow_test_dataset manual__2026-02-27T17:00:50.251864+00:00 [queued]>
+[2026-02-27T17:05:56.944+0000] {taskinstance.py:2170} INFO - Starting attempt 2 of 2
+[2026-02-27T17:05:56.965+0000] {taskinstance.py:2191} INFO - Executing <Task(BigQueryCreateEmptyDatasetOperator): create_airflow_test_dataset> on 2026-02-27 17:00:50.251864+00:00
+[2026-02-27T17:05:56.973+0000] {standard_task_runner.py:60} INFO - Started process 2024 to run task
+[2026-02-27T17:05:56.978+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', '01_gcp_connection_test', 'create_***_test_dataset', 'manual__2026-02-27T17:00:50.251864+00:00', '--job-id', '17', '--raw', '--subdir', 'DAGS_FOLDER/gcp_setup_test.py', '--cfg-path', '/tmp/tmpgzxrlcvd']
+[2026-02-27T17:05:56.981+0000] {standard_task_runner.py:88} INFO - Job 17: Subtask create_***_test_dataset
+[2026-02-27T17:05:57.098+0000] {task_command.py:423} INFO - Running <TaskInstance: 01_gcp_connection_test.create_airflow_test_dataset manual__2026-02-27T17:00:50.251864+00:00 [running]> on host 894c6a12a495
+[2026-02-27T17:05:57.321+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='mesum' AIRFLOW_CTX_DAG_ID='01_gcp_connection_test' AIRFLOW_CTX_TASK_ID='create_***_test_dataset' AIRFLOW_CTX_EXECUTION_DATE='2026-02-27T17:00:50.251864+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-27T17:00:50.251864+00:00'
+[2026-02-27T17:05:57.353+0000] {connection.py:234} WARNING - Connection schemes (type: google_cloud_platform) shall not contain '_' according to RFC3986.
+[2026-02-27T17:05:57.364+0000] {base.py:83} INFO - Using connection ID 'google_cloud_default' for task execution.
+[2026-02-27T17:05:57.366+0000] {bigquery.py:469} INFO - datasetId was not specified in `dataset_reference`. Will use default value ***_test_dataset.
+[2026-02-27T17:05:57.368+0000] {bigquery.py:469} INFO - projectId was not specified in `dataset_reference`. Will use default value formal-hybrid-488715-g5.
+[2026-02-27T17:05:57.370+0000] {bigquery.py:480} INFO - Creating dataset: ***_test_dataset in project: formal-hybrid-488715-g5 
+[2026-02-27T17:05:57.397+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/providers/google/cloud/operators/bigquery.py", line 2013, in execute
+    dataset = bq_hook.create_empty_dataset(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/providers/google/common/hooks/base_google.py", line 477, in inner_wrapper
+    return func(self, *args, **kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/providers/google/cloud/hooks/bigquery.py", line 481, in create_empty_dataset
+    dataset_object = self.get_client(project_id=project_id, location=location).create_dataset(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/providers/google/cloud/hooks/bigquery.py", line 162, in get_client
+    credentials=self.get_credentials(),
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/providers/google/common/hooks/base_google.py", line 298, in get_credentials
+    credentials, _ = self.get_credentials_and_project_id()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/providers/google/common/hooks/base_google.py", line 275, in get_credentials_and_project_id
+    credentials, project_id = get_credentials_and_project_id(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/providers/google/cloud/utils/credentials_provider.py", line 362, in get_credentials_and_project_id
+    return _CredentialProvider(*args, **kwargs).get_credentials_and_project()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/providers/google/cloud/utils/credentials_provider.py", line 213, in __init__
+    raise AirflowException(
+airflow.exceptions.AirflowException: The `keyfile_dict`, `key_path`, and `key_secret_name` fields are all mutually exclusive. Please provide only one value.
+[2026-02-27T17:05:57.416+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=01_gcp_connection_test, task_id=create_***_test_dataset, execution_date=20260227T170050, start_date=20260227T170556, end_date=20260227T170557
+[2026-02-27T17:05:57.454+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 17 for task create_***_test_dataset (The `keyfile_dict`, `key_path`, and `key_secret_name` fields are all mutually exclusive. Please provide only one value.; 2024)
+[2026-02-27T17:05:57.488+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-02-27T17:05:57.582+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
