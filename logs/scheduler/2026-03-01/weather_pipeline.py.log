@@ -2218,3 +2218,381 @@ Traceback (most recent call last):
 airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_pipeline>, <DAG: weather_data_pipeline>}
 [2026-03-01T09:37:52.784+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
 [2026-03-01T09:37:52.807+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.121 seconds
+[2026-03-01T09:38:23.194+0000] {processor.py:161} INFO - Started process (PID=12841) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:38:23.196+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:38:23.197+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:38:23.197+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:38:23.259+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:38:23.282+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:38:23.279+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_pipeline>, <DAG: weather_data_pipeline>}
+[2026-03-01T09:38:23.320+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:38:23.398+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.210 seconds
+[2026-03-01T09:38:53.516+0000] {processor.py:161} INFO - Started process (PID=12897) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:38:53.517+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:38:53.519+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:38:53.518+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:38:53.569+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:38:53.580+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:38:53.578+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_pipeline>, <DAG: weather_data_pipeline>}
+[2026-03-01T09:38:53.581+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:38:53.609+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.101 seconds
+[2026-03-01T09:39:23.779+0000] {processor.py:161} INFO - Started process (PID=12953) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:39:23.781+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:39:23.782+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:39:23.782+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:39:23.830+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:39:23.841+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:39:23.839+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_data_pipeline>, <DAG: weather_pipeline>}
+[2026-03-01T09:39:23.842+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:39:23.857+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.084 seconds
+[2026-03-01T09:39:54.075+0000] {processor.py:161} INFO - Started process (PID=13007) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:39:54.077+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:39:54.081+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:39:54.080+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:39:54.135+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:39:54.146+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:39:54.143+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_data_pipeline>, <DAG: weather_pipeline>}
+[2026-03-01T09:39:54.147+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:39:54.163+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.093 seconds
+[2026-03-01T09:40:24.683+0000] {processor.py:161} INFO - Started process (PID=13063) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:40:24.685+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:40:24.687+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:40:24.686+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:40:24.749+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:40:24.762+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:40:24.760+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_pipeline>, <DAG: weather_data_pipeline>}
+[2026-03-01T09:40:24.764+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:40:24.780+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.103 seconds
+[2026-03-01T09:40:55.551+0000] {processor.py:161} INFO - Started process (PID=13119) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:40:55.553+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:40:55.556+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:40:55.555+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:40:55.622+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:40:55.636+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:40:55.633+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_data_pipeline>, <DAG: weather_pipeline>}
+[2026-03-01T09:40:55.638+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:40:55.664+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.120 seconds
+[2026-03-01T09:41:26.601+0000] {processor.py:161} INFO - Started process (PID=13175) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:41:26.603+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:41:26.606+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:41:26.605+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:41:26.691+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:41:26.709+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:41:26.704+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_pipeline>, <DAG: weather_data_pipeline>}
+[2026-03-01T09:41:26.713+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:41:26.744+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.153 seconds
+[2026-03-01T09:41:57.268+0000] {processor.py:161} INFO - Started process (PID=13231) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:41:57.272+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:41:57.274+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:41:57.273+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:41:57.337+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:41:57.358+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:41:57.355+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_data_pipeline>, <DAG: weather_pipeline>}
+[2026-03-01T09:41:57.360+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:41:57.380+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.119 seconds
+[2026-03-01T09:42:28.303+0000] {processor.py:161} INFO - Started process (PID=13287) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:42:28.305+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:42:28.307+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:42:28.306+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:42:28.363+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:42:28.382+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:42:28.377+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_pipeline>, <DAG: weather_data_pipeline>}
+[2026-03-01T09:42:28.384+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:42:28.410+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.111 seconds
+[2026-03-01T09:42:58.569+0000] {processor.py:161} INFO - Started process (PID=13343) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:42:58.571+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:42:58.574+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:42:58.573+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:42:58.637+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:42:58.659+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:42:58.653+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_pipeline>, <DAG: weather_data_pipeline>}
+[2026-03-01T09:42:58.661+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:42:58.691+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.129 seconds
+[2026-03-01T09:43:29.287+0000] {processor.py:161} INFO - Started process (PID=13399) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:43:29.289+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:43:29.291+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:43:29.290+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:43:29.348+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:43:29.364+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:43:29.362+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_data_pipeline>, <DAG: weather_pipeline>}
+[2026-03-01T09:43:29.365+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:43:29.383+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.102 seconds
+[2026-03-01T09:43:59.943+0000] {processor.py:161} INFO - Started process (PID=13455) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:43:59.946+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:43:59.948+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:43:59.948+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:44:00.080+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:44:00.097+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:44:00.094+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_pipeline>, <DAG: weather_data_pipeline>}
+[2026-03-01T09:44:00.099+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:44:00.121+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.194 seconds
+[2026-03-01T09:44:30.819+0000] {processor.py:161} INFO - Started process (PID=13511) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:44:30.822+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:44:30.826+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:44:30.824+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:44:30.973+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:44:30.987+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:44:30.984+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_pipeline>, <DAG: weather_data_pipeline>}
+[2026-03-01T09:44:30.990+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:44:31.011+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.203 seconds
+[2026-03-01T09:45:01.214+0000] {processor.py:161} INFO - Started process (PID=13567) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:45:01.216+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:45:01.218+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:45:01.218+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:45:01.281+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:45:01.295+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:45:01.292+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_data_pipeline>, <DAG: weather_pipeline>}
+[2026-03-01T09:45:01.296+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:45:01.318+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.110 seconds
+[2026-03-01T09:45:31.855+0000] {processor.py:161} INFO - Started process (PID=13623) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:45:31.857+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:45:31.860+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:45:31.859+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:45:31.918+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:45:31.933+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:45:31.930+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_pipeline>, <DAG: weather_data_pipeline>}
+[2026-03-01T09:45:31.936+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:45:31.954+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.105 seconds
+[2026-03-01T09:46:02.317+0000] {processor.py:161} INFO - Started process (PID=13679) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:46:02.319+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:46:02.321+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:46:02.320+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:46:02.374+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:46:02.393+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:46:02.387+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_pipeline>, <DAG: weather_data_pipeline>}
+[2026-03-01T09:46:02.394+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:46:02.411+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.100 seconds
+[2026-03-01T09:46:33.008+0000] {processor.py:161} INFO - Started process (PID=13735) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:46:33.011+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:46:33.016+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:46:33.015+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:46:33.081+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:46:33.099+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:46:33.096+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_data_pipeline>, <DAG: weather_pipeline>}
+[2026-03-01T09:46:33.101+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:46:33.122+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.121 seconds
+[2026-03-01T09:47:03.755+0000] {processor.py:161} INFO - Started process (PID=13791) to work on /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:47:03.757+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline.py for tasks to queue
+[2026-03-01T09:47:03.759+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:47:03.759+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:47:03.816+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py:437 AirflowProviderDeprecationWarning: Class `SimpleHttpOperator` is deprecated and will be removed in a future release. Please use `HttpOperator` instead.
+[2026-03-01T09:47:03.828+0000] {logging_mixin.py:188} INFO - [2026-03-01T09:47:03.826+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/weather_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/weather_pipeline.py", line 80, in <module>
+    get_weather >> upload_to_gcs >> load_to_bq
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 104, in __rshift__
+    self.set_downstream(other)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 262, in set_downstream
+    self._set_relatives(task_or_task_list, upstream=False, edge_modifier=edge_modifier)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskmixin.py", line 228, in _set_relatives
+    raise AirflowException(f"Tried to set relationships between tasks in more than one DAG: {dags}")
+airflow.exceptions.AirflowException: Tried to set relationships between tasks in more than one DAG: {<DAG: weather_pipeline>, <DAG: weather_data_pipeline>}
+[2026-03-01T09:47:03.830+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/weather_pipeline.py
+[2026-03-01T09:47:03.848+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline.py took 0.099 seconds
